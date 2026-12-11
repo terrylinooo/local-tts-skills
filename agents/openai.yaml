@@ -1,0 +1,5 @@
+interface:
+  display_name: "Local TTS Skills"
+  short_description: "Pick and install a local TTS or voice cloning skill from 11 open-source models"
+policy:
+  allow_implicit_invocation: true
